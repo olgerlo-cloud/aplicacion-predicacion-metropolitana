@@ -1,0 +1,5 @@
+{
+  "name": "Public Witnessing Coordinator",
+  "description": "An intelligent application for coordinating public preaching schedules. It helps organize shifts for exhibitors, manage replacements, and maintain clear communication with all designated participants.",
+  "requestFramePermissions": []
+}
